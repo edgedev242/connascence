@@ -1,7 +1,6 @@
 package de.flamestro.name;
 
 public class NameConnascence {
-
     static class Time{
         int hour;
         int minute;
@@ -13,8 +12,5 @@ public class NameConnascence {
             this.second = second;
         }
     }
-
-    public NameConnascence() {
-        var time = new Time(12, 12, 12);
-    }
 }
+
